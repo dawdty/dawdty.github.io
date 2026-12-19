@@ -31,7 +31,7 @@
   weldrank is an elo-based ranking website for welds. why do this? demand for welders is outpacing supply, and outside of local hiring pipelines it can be hard to see what talent looks like on a national level. this is a fun game to surface that talent naturally using participants. participants are ranked weekly and are given badges for top ranking placements at the end of the voting period. there's also a discussion board for welding specific topics, as well as jobs.
   <br>
   <br>
-  under the hood: next.js on vercel, supabase (postgres, auth, storage), a scheduled postgres job for the weekly reset, a siglip image model that checks uploads are actually welds, and perceptual hashing so the same photo can't be posted twice. 
+  under the hood: next.js on vercel, supabase (postgres, auth, storage), a scheduled postgres job for the weekly reset, a siglip image model that checks uploads are actually welds, and perceptual hashing so the same photo can't be posted twice. administrators also have RBAC-gated moderation tools.
   <br>
   <a href="https://github.com/dawdty/weldrank">github</a>
 </main>
